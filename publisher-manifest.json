@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "1f927f8cb75246f263f91648",
+  "owner": "qkdt9ecd6c",
+  "repo": "page-a779c5e7861784cc26416155",
+  "title": "ABCloud",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "a779c5e7861784cc26416155",
+      "a": "ABCloud",
+      "b": "机场官网线路发布页",
+      "entity": "ABCloud",
+      "brand": "ABCloud",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4480ac3f1f7401cfd917dc05470c9fa0c3e56252d49a31b4c303a39a3c8002d4",
+      "content": {
+        "primary_entity": "ABCloud",
+        "keyword1": "ABCloud",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备类型选择客户端，手机、电脑与路由器各有适配方案。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，按订阅文档完成配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选套餐配客户端",
+          "AI_DESCRIPTION": "，提供多档订阅套餐与设备适配选择。基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB、支持 5 台设备并含 IPLC 专线，团队版每月 1000GB、支持 20 台设备与定制路由。按年付可节省费用，适合长期使用。配置前请确认设备数量与流量需求，再按客户端文档导入订阅。",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备，适合单人或轻量使用；旗舰版每月 300GB、5 台设备并含 IPLC 专线，适合多设备与游戏加速；团队版每月 1000GB、20 台设备，适合多人协作。",
+          "AI_FAQ_ANSWER_2": "一般需要先在设备上安装支持的客户端，再从订阅信息中获取配置链接或参数，按客户端文档导入订阅。不同系统的客户端操作方式略有差异。",
+          "AI_FAQ_ANSWER_3": "可以。在套餐的设备数量上限内，同一订阅可配置到多台设备，同时在线数量以所选套餐为准，超出上限的设备无法同时连接。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付更划算，例如基础版按年付为 ¥150/年，旗舰版按年付为 ¥350/年。如果使用周期超过三个月，按年付通常能节省更多费用。",
+          "AI_FAQ_ANSWER_5": "优先检查订阅链接是否完整、客户端版本是否兼容，以及当前设备数是否已满。如果仍无法连接，可切换节点或联系工单支持获取帮助。",
+          "AI_FAQ_INTRO": "套餐选择、订阅导入与设备限制。",
+          "AI_FAQ_QUESTION_1": "ABCloud 三档套餐分别适合什么使用场景？",
+          "AI_FAQ_QUESTION_2": "在手机或电脑上配置 ABCloud 需要哪些步骤？",
+          "AI_FAQ_QUESTION_3": "一个订阅可以同时用在多台设备上吗？",
+          "AI_FAQ_QUESTION_4": "按月付和按年付在费用上差别大吗？",
+          "AI_FAQ_QUESTION_5": "配置后无法连接应该从哪里排查？",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FEATURES_INTRO": "从套餐档位、设备数量与订阅周期三个角度快速了解。",
+          "AI_FEATURES_TITLE": "套餐与设备要点",
+          "AI_FEATURE_TEXT_1": "基础版 100GB/3 台设备，旗舰版 300GB/5 台设备，团队版 1000GB/20 台设备，按使用人数与流量挑选档位。",
+          "AI_FEATURE_TITLE_1": "按流量与人数选档",
+          "AI_FEATURE_TEXT_2": "手机、电脑与路由器使用不同客户端，安装后按文档导入订阅信息即可完成配置。",
+          "AI_FEATURE_TITLE_2": "客户端适配设备",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可选年付。",
+          "AI_FEATURE_TITLE_3": "月付与年付灵活选",
+          "AI_GUIDE_INTRO": "三步完成从选择到配置的流程。",
+          "AI_GUIDE_TITLE": "开始使用三步走",
+          "AI_HERO_INTRO": "ABCloud 提供基础版、旗舰版与团队版三档订阅，流量从每月 100GB 到 1000GB，设备数从 3 台到 20 台。旗舰版含 IPLC 专线，适合游戏与流媒体。按年付更省，按设备选择客户端即可完成订阅配置。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备灵活配置",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖 100GB 至 1000GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版含 IPLC 专线，适合游戏加速",
+          "AI_HIGHLIGHT_3": "年付更省，长期使用降低月均成本",
+          "AI_PLANS_INTRO": "基础版 ¥15/月、旗舰版 ¥35/月、团队版 ¥85/月，年付分别为 ¥150、¥350、¥850，按流量与设备数选择。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "根据日常流量与同时在线设备数，在基础版、旗舰版、团队版中选择合适档位；游戏或流媒体需求可优先考虑旗舰版的 IPLC 专线。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端兼容情况，检查套餐支持的设备数量是否满足需要，并留意按月或按年订阅周期。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_3": "在对应设备上安装客户端，按客户端文档导入订阅信息，完成后测试连接并切换节点。",
+          "AI_STEP_TITLE_3": "依文档配置订阅",
+          "AI_VISUAL_TITLE": "ABCloud 套餐与客户端"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "pingyuanjob.cn",
+    "host": "pingyuanjob.cn"
+  },
+  "file_hashes": {
+    "index.html": "f3d0e4e1d1b3159c1bb2fb3c69bd0f5e30c4a5a1b03e15547f00ba7f248acf63",
+    "sitemap.xml": "006fe0518341f07794f2a242c73b583c625ab81acf671de8b68315d37c5bf218",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "3c67ce89a1afeda0a6bb6f051527a01349fac5720459dfaf69466a90570a7f3d",
+    "robots.txt": "cfeba7530ea6fc8aee5f0d542bd5cfe5714f99370812eeb37108d268c73c1910",
+    "67f4cf46386c127c1f5691328ab3b8e5.txt": "3fcea3ea1d4286dda9971095c96b2473f56b4de213a2612dba6c437a938c4d2f"
+  },
+  "revision": "6acb33d9ac208b547812d36399a072dcad8d53cab1cd895dca7a887790f4dc88"
+}
